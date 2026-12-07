@@ -1,11 +1,5 @@
 [
     {
-        "date": "10 DEC",
-        "title": "Autodesk Civil 3D - Nível II",
-        "description": "10ª Edição | online",
-        "image_url": "https://www.itecons.uc.pt/storage/W1siZiIsIjIwMjYvMDkvMTYvM2h5ZnJxODhnOV9DMTE0X05JSS5qcGciXSxbInAiLCJ0aHVtYiIsIjY0MHg2NDAjIl1d?sha=4e24e7818b7bb109"
-    },
-    {
         "date": "11 DEC",
         "title": "BIM – REVIT ARCHITECTURE (FUNDAMENTAL)",
         "description": "4ª EDIÇÃO | ONLINE (CURSO SÍNCRONO)",
@@ -28,5 +22,11 @@
         "title": "Symposium E2H - Efficient Windows and façades",
         "description": "",
         "image_url": "https://www.itecons.uc.pt/storage/W1siZiIsIjIwMjYvMTAvMjMvN3NhcG1keDZ2Ml9pbWFnZW1fZXZlbnRvc19zaXRlX2l0ZWNvbnNfY29waWFyLmpwZyJdLFsicCIsInRodW1iIiwiNjQweDY0MCMiXV0?sha=0f7fd7e1938c85bf"
+    },
+    {
+        "date": "18 MAR",
+        "title": "4th Symposium on Acoustics and Vibrations",
+        "description": "",
+        "image_url": "https://www.itecons.uc.pt/storage/W1siZiIsIjIwMjYvMDcvMjMvMjZwbTR0eGp5c19hY3VzdGljYS5qcGciXSxbInAiLCJ0aHVtYiIsIjY0MHg2NDAjIl1d?sha=6b88fc1436462f42"
     }
 ]
